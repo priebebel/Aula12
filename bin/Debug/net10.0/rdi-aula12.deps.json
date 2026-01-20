@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "rdi-aula12/1.0.0": {
+        "runtime": {
+          "rdi-aula12.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "rdi-aula12/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
